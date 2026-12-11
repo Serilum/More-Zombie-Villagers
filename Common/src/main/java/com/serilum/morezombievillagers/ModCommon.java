@@ -1,7 +1,7 @@
 package com.serilum.morezombievillagers;
 
-import com.natamus.collective.globalcallbacks.ConfigCallback;
-import com.natamus.collective.objects.SAMObject;
+import com.serilum.collective.globalcallbacks.ConfigCallback;
+import com.serilum.collective.objects.SAMObject;
 import com.serilum.morezombievillagers.config.ConfigHandler;
 import com.serilum.morezombievillagers.util.Reference;
 import net.minecraft.world.entity.EntityTypes;
